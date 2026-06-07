@@ -1,5 +1,7 @@
 # 🤖 LLM for Dummies
 
+**▶ Live site: https://ronreiter.github.io/llm-for-dummies/**
+
 An interactive, single-page React app that teaches how large language models actually work — one simple, visual step at a time. Inspired by [how-llms-actually-work](https://www.0xkato.xyz/how-llms-actually-work/).
 
 Pick a chapter from the sidebar, read the plain-language explanation, play with the interactive widget, and click **Next**. Progress is saved in your browser.
